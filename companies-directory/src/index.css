@@ -1,0 +1,94 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #fff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: #111827;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 12px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.input, .select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  min-width: 160px;
+}
+
+.view-toggle button {
+  padding: 8px 10px;
+  margin-left: 6px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+}
+.view-toggle .active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+/* cards grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.company-card {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  box-shadow: 0 2px 6px rgba(17,24,39,0.03);
+}
+
+.company-card h3 {
+  margin: 0 0 6px 0;
+}
+
+
+/* misc */
+.loading, .error, .no-results {
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.pagination {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.pagination button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+}
